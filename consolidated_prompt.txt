@@ -1,0 +1,471 @@
+# ENSTP Study Resources
+
+This document provides a comprehensive and structured list of all courses, exercises, exams, and supplementary materials for students at the École Nationale Supérieure des Travaux Publics (ENSTP).
+
+## Preparatory Cycle
+
+### First Year
+
+#### Semester 1
+
+*   **Algebra 1**
+    *   **Courses (French):**
+        *   [Chapter 1](https://drive.google.com/file/d/1dsPN3UDDSWeWKMxFgZDS--WBQG_uDlU9/view?usp=drive_link)
+        *   [Chapter 2](https://drive.google.com/file/d/1dsPN3UDDSWeWKMxFgZDS--WBQG_uDlU9/view?usp=drive_link)
+        *   [Chapter 3](https://drive.google.com/file/d/1dsPN3UDDSWeWKMxFgZDS--WBQG_uDlU9/view?usp=drive_link)
+        *   [Chapter 4](https://drive.google.com/file/d/1dsPN3UDDSWeWKMxFgZDS--WBQG_uDlU9/view?usp=drive_link)
+    *   **Courses (English):**
+        *   [All Chapters](https://drive.google.com/drive/folders/1k27NTpAwY1ivkashFYwoYfXPQ9WED93X?usp=drive_link)
+    *   **Exams:**
+        *   [French Exams](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+        *   [English Exams](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+    *   **Interrogations & Exercises (French):**
+        *   [Interrogation 1](https://drive.google.com/file/d/1bB7kjg-u0lT25FsSL1uQ9LTGlsFZ696Y/view?usp=drive_link) & [Correction](https://drive.google.com/file/d/1oThF_QmAP6dgb5aWnluujbft19M1Qnc_/view?usp=drive_link)
+        *   [Interrogation 2 (with correction)](https://drive.google.com/file/d/1cySBu3er3SQSsHzQVZAYz7Xv440v7f7m/view?usp=drive_link)
+        *   [Interrogation 3 (with correction)](https://drive.google.com/file/d/12PDwJfLdO5OMwnIYQIU2GClbtL2DibUu/view?usp=drive_link)
+        *   [Interrogation 4](https://drive.google.com/file/d/1oQZ_2NoB8QwH4Ui5qTKY6j8rngCipumT/view?usp=drive_link) & [Correction](https://drive.google.com/file/d/1dsPN3UDDSWeWKMxFgZDS--WBQG_uDlU9/view?usp=drive_link)
+
+*   **Analysis 1**
+    *   **Courses (French & English):**
+        *   [Chapter 1](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+        *   [Chapter 2](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+        *   [Chapter 3](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+        *   [Chapter 4](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+        *   [Chapter 5](https://drive.google.com/file/d/1p83jbgXs7d0KNWoBMRIsbdzmNtQLrUCf/view?usp=drive_link)
+    *   **TD Series:**
+        *   [Series 1](https://drive.google.com/open?id=1-pZg2YaS6LEfl1MQOFbfP-UFx9OoUNfq&usp=drive_copy)
+        *   [Series 2](https://drive.google.com/open?id=1n3C2M2AdgQ7TfhXBz-vaAJ-JqTduwGN7&usp=drive_copy)
+        *   [Series 3](https://drive.google.com/open?id=1MCs8Fd6auliRCb3DKbbbhWq-9ukWLk9t&usp=drive_copy)
+        *   [Series 4](https://drive.google.com/open?id=18QLGbP1Tt8F1BS0D8do808myK9-xgiHk&usp=drive_copy)
+        *   [Series 5](https://drive.google.com/open?id=1-buUT2nhtJteX__cdfxn5m527VPIQTCx&usp=drive_copy)
+        *   [Series 6](https://drive.google.com/open?id=1xDpG8aGYMF1EdYb2giLeh56t5av303V4&usp=drive_copy)
+    *   **Exams:**
+        *   [Exam Collection](https://drive.google.com/open?id=18YG0Xo8pm-kAVPpgPfsDWZnxVVbbZ8u_&usp=drive_copy)
+
+*   **Physics 1**
+    *   **Courses (French):**
+        *   [Course Files](https://drive.google.com/open?id=1gg3N6GJaMsfzmycbBWc1C_xNh9w6B9IY&usp=drive_copy)
+    *   **TD Series (English):**
+        *   [TD Files](https://drive.google.com/open?id=1IaLzVn6aDMpZL_Xq_X9hzVKIU8-tNdSk&usp=drive_copy)
+    *   **Solutions (English):**
+        *   [Solution Files](https://drive.google.com/open?id=1NlwoyBZZkoQN91dUEuQDx4PhW-cW6Hi2&usp=drive_copy)
+    *   **Exams (English):**
+        *   [Exam Files](https://drive.google.com/open?id=1UZ84wd3G-I0icVI5UaEgW5XORfhZKoAp&usp=drive_copy)
+
+*   **Chemistry 1**
+    *   **Courses (English & French):**
+        *   [English Courses](https://drive.google.com/open?id=1wo68ow2R-bShpD3dOKzdoX8WE1JdYiJD&usp=drive_copy)
+        *   [French Courses](https://drive.google.com/open?id=1gREiRUWzQO6xCAAPSe6MVLE8RdOfshYp&usp=drive_copy)
+    *   **TD & Exercises (English & French):**
+        *   [English TD](https://drive.google.com/open?id=1BxEUImbPAU3rgBrbzwQY8a6jeieD7wwF&usp=drive_copy)
+        *   [French TD](https://drive.google.com/open?id=1Xm_bBC-66XTVwEUClGNUi6pRK8L7HsAb&usp=drive_copy)
+    *   **Exams (English):**
+        *   [Exam Files](https://drive.google.com/open?id=18Gh82Cb3oVKr0gtMLOPNfuY3j7rgR7Ka&usp=drive_copy)
+
+*   **Other Subjects**
+    *   **Economy 1:** [Course Materials](https://drive.google.com/open?id=1iA34R0k1NsGZl8bMmiwKdNSl4cu2dcXN&usp=drive_copy)
+    *   **Technical Drawing 1:** [Course Materials](https://drive.google.com/open?id=1MylbIh4-N696EgAEC2hmhm0Lt2TS7CPi&usp=drive_copy)
+    *   **French 1:** [Course Materials](https://drive.google.com/open?id=1NU3VfDdFDeQAiVh63RXRhMgYEq2Pr2Qp&usp=drive_copy)
+    *   **Informatics 1:** [French Course](https://drive.google.com/open?id=1zBvi9NPcOv_CMNq_CHxYbdwSKckmJZIM&usp=drive_copy), [English Course](https://drive.google.com/open?id=1NWXjHQtdqkK5ZXo3ddIiaXaJyR1bWttw&usp=drive_copy)
+    *   **Human Engineering 1:** [Course Materials](https://drive.google.com/open?id=1Yd4gzS7KNeC4eb7lvPlQSJEyR-10UDYw&usp=drive_copy)
+    *   **Statistics 1:** [Course Materials](https://drive.google.com/open?id=1H3NHKKw7rBt8IAb5rcSFctKUuyR81pyh&usp=drive_copy)
+
+#### Semester 2
+
+*   **Algebra 2**
+    *   **Courses (English):**
+        *   [Part 1](https://drive.google.com/open?id=1toDaW_GXlIcU9JTBsRKN3bFvS0vssFBB&usp=drive_copy)
+        *   [Part 2](https://drive.google.com/open?id=1mnEWheCjf5jHJn5a08B7ppeZsjazPm2W&usp=drive_copy)
+    *   **TD & Exercises (French & English):**
+        *   [French TD](https://drive.google.com/open?id=1mC9P6VfLeentC0wBiIHBCX_E31Drxbo6&usp=drive_copy)
+        *   [English TD](https://drive.google.com/open?id=1_YdK_Jl5wgK6eglITPMi9ImuWnauCXRM&usp=drive_copy)
+    *   **Exams (English):** [Exam & Book](https://drive.google.com/open?id=1q3FgX4Od0Ppp-Myrf4CtBqXfx66HQRqH&usp=drive_copy)
+
+*   **Analysis 2**
+    *   **Courses (English):**
+        *   [Part 1](https://drive.google.com/open?id=10p7YCf0ALx3YNqyhj1csgD17ermqE3jQ&usp=drive_copy)
+        *   [Part 2](https://drive.google.com/open?id=1rVtSNp3AJu6jX_0ps_b9REi2cSNRogeR&usp=drive_copy)
+    *   **TD & Exercises (English & French):**
+        *   [English TD](https://drive.google.com/open?id=1d29OOQ99gWGu7TpQyt-oFn3a9AL44CmK&usp=drive_copy)
+        *   [French TD](https://drive.google.com/open?id=13VE9TFfRY2EMNMValVlOusT6bf9wguLJ&usp=drive_copy)
+    *   **Exams (English):** [Exam Files](https://drive.google.com/open?id=1Km_yfY69vU2CgXbASSlBSb5y2Td7ZUxS&usp=drive_copy)
+
+*   **Chemistry 2 (Thermodynamics)**
+    *   **Courses, TD & Exercises (English):** [Complete Set](https://drive.google.com/open?id=12cNPpeZqxzc4jmuwQbgDvgcPEK_NJyhV&usp=drive_copy)
+
+*   **Physics 2**
+    *   **Courses (English):** [Course Files](https://drive.google.com/open?id=12cNPpeZqxzc4jmuwQbgDvgcPEK_NJyhV&usp=drive_copy)
+    *   **TD & Exercises:** [TD Files](https://drive.google.com/open?id=1Kyw_ZVp-keEKP_92FrHEYII7pqGYPy_8&usp=drive_copy)
+    *   **Exams (English):** [Exam Files](https://drive.google.com/open?id=1Kyw_ZVp-keEKP_92FrHEYII7pqGYPy_8&usp=drive_copy)
+
+*   **Other Subjects**
+    *   **Informatics 2:** [French Course](https://drive.google.com/open?id=1ZyRj2Ovt_Vwsp6Bb1qUPKAq31HwFrd-c&usp=drive_copy), [Exams](https://drive.google.com/open?id=1gNEL-JMTaLarqSTU2PW8oajhQfdHL7iD&usp=drive_copy)
+    *   **Probabilities:** [French Exam](https://drive.google.com/open?id=1Dc98vRYeBm9G2kVtVYdk4MifMLfHn391&usp=drive_copy), [English Exam](https://drive.google.com/open?id=1fkjiVgjhXZkJsJ_lPLEQABnDbwJISr_E&usp=drive_copy), [English Course](https://drive.google.com/open?id=1s01zEkJPl7xsKzAvO2g08NcDISZN2s5O&usp=drive_copy)
+    *   **Economy 2:** [Course Materials](https://drive.google.com/open?id=1-Az9s8vFVtFwFcyO6v2WEan1ydVqn3p1&usp=drive_copy)
+    *   **Human Engineering 2:** [Course Materials](https://drive.google.com/open?id=16Gd3HqesZ_I2sJdYTkbQrFIvxfLpQoRY&usp=drive_copy)
+
+## Engineering Cycle
+
+### First Year - DIB (Basic Infrastructures)
+
+*   **Semester 1**
+    *   **MDF (Fluid Mechanics):** [Ultimate Pack](https://drive.google.com/open?id=1hjhU5JTE1L-AYV3742jsQRZiuy5FMAv7&usp=drive_copy)
+    *   **MDC (Continuum Mechanics):** [Pack](https://drive.google.com/drive/folders/1aeP9kt2GbSM1GYwUdgUY7FVv2pCXfQVB?usp=drive_link)
+    *   **MDS (Solid Mechanics):** [Pack](https://drive.google.com/drive/folders/1h6i8pwBI2atdcKjcM5EZdT8LcYL8sJe4?usp=drive_link)
+    *   **MMC (Mechanics of Continuous Media):** [Courses](https://drive.google.com/open?id=1ZS3VZaDzUJwBEDeb7hxcpr9Phd9wMOnl&usp=drive_copy)
+    *   **RDM (Strength of Materials):** [Ultimate Pack](https://drive.google.com/drive/folders/1-K1dMIhi0g6ta8suoXSEX51vZywZsPJQ?usp=drive_link)
+    *   **Topography:** [Courses](https://drive.google.com/open?id=1UsdvcZCnSWrY7qwgdP2tVXysN_HnzCrw&usp=drive_copy)
+    *   **Geology:** [Courses](https://drive.google.com/open?id=1Oni7x9JSOF2wLCZXWPdaapD70k3wXmWV&usp=drive_copy)
+    *   **ANANUM (Numerical Analysis):** [Exams](https://drive.google.com/open?id=1lCBvB9GmI6mEzmrSSLv6c9rFx2434MAQ&usp=drive_copy)
+    *   **Applied Hydrology:** [Ultimate Pack](https://drive.google.com/open?id=1jAPHwB3CCwvhT7ZTBayIesnzhkucMWXt&usp=drive_copy)
+
+*   **Semester 2**
+    *   **ROUTE:** [Ultimate Pack](https://drive.google.com/open?id=10eZY0dkojDUx8kmIQ7TmkbboJtZbB4zZ&usp=drive_copy)
+    *   **RDM 2:** *Coming Soon*
+    *   **MMC 2:** [Pack](https://drive.google.com/open?id=1OiBgCWDrNt2tWyAAH2yIQ6ppCKzXdiSh&usp=drive_copy)
+    *   **MDS 3:** [Ultimate Pack](https://drive.google.com/open?id=1zuNjlqYLMcS2nqz42Jx5RuMQcPENxIDP&usp=drive_copy)
+    *   **MDC 2:** *Coming Soon*
+    *   **Applied Hydraulics:** *Coming Soon*
+    *   **Structure:** [Ultimate Pack](https://drive.google.com/open?id=1mmEd-O17HuQi1uSv7rOTkSl0GSopbj09&usp=drive_copy)
+
+### First Year - DMS (Materials and Structures)
+
+*   **Semester 1**
+    *   **Topology:** [Course](https://drive.google.com/open?id=1NyWU7wuH3pB8fZzSXJYDk9F5CSN1hEbs&usp=drive_copy)
+    *   **RDM:** [Courses by Chapter](https://drive.google.com/open?id=145j_195_NqVx30wqPW6DAXV8qlVz05Dm&usp=drive_copy)
+    *   **PGC:** [Courses by Chapter](https://drive.google.com/open?id=1JADFBLnBLFJloTowsBFeDj99LMFq7DTe&usp=drive_copy)
+    *   **MMC:** [Course](https://drive.google.com/open?id=1vdYVvZNBxsl8YyfH_0N8wR-Mk3H8qnTp&usp=drive_copy)
+    *   **MDS:** [TD](https://drive.google.com/open?id=1O8JmhXn_fhFgo5w3yEqAk_v7Z746nI1t&usp=drive_copy)
+    *   **MDF:** [TD](https://drive.google.com/open?id=1ZMtdLm-WroDg0gv7Ihq4fXwyF8t811ox&usp=drive_copy)
+    *   **MDC:** [Course](https://drive.google.com/open?id=1s3mRg0nDYaG_xR4mxoTV2Q-Io-QCzZJ2&usp=drive_copy)
+    *   **Geology:** [Course](https://drive.google.com/open?id=1tJhNeQeYc4ODLcyLAjkxQnHlAyNTBj8x&usp=drive_copy)
+    *   **ANANUM:** [Ultimate Pack](https://drive.google.com/open?id=1gwVUC5ixS7CM7du3tyUm7wLwhNH0CN6M&usp=drive_copy)
+
+*   **Semester 2**
+    *   **Structure:** [Course](https://drive.google.com/open?id=1q7EGYCokJ7bRRFx1NZsDCl_pxqrKLu_A&usp=drive_copy)
+    *   **Route:** [Course](https://drive.google.com/open?id=1jPFW36G4QbXQzankoXhuAwnsGWQ3KHdy&usp=drive_copy)
+    *   **RDM:** [Course](https://drive.google.com/open?id=1wBiPykuAlUSp9j90oR9Vi4py3LhLjGiM&usp=drive_copy)
+    *   **MMC:** [Course](https://drive.google.com/open?id=1uJ9tX_1V8dDgur_mOJNv78dCNocRqb1B&usp=drive_copy)
+    *   **MDS3:** [Course](https://drive.google.com/open?id=1Edlq-Sa-JmcsSB_b-eqGPtiaIuXY5kg2&usp=drive_copy)
+    *   **MDS:** [Course](https://drive.google.com/open?id=1NyGiiMptpksgFrzyqtR-gUFdPtvezC3p&usp=drive_copy)
+    *   **MDC2:** [Ultimate Pack](https://drive.google.com/open?id=10mdXwENDNgShXYRWoyrnzYp9JttIqDr4&usp=drive_copy)
+    *   **Applied Hydraulics:** [Ultimate Pack](https://drive.google.com/drive/folders/1RbRRCxiUc8EfLz9YEYtfrcSvgJ36xaWA?usp=drive_link)
+    *   **Reinforced Concrete:** [Ultimate Pack](https://drive.google.com/drive/folders/1XoB78Y_uIE-_qLiNRSQZLa5_p_onIiL_?usp=drive_link)
+    *   **English:** [Resources](https://drive.google.com/open?id=1KYPZpfPjsQrJbqz3aAdUKCw-iXSseJTL&usp=drive_copy)
+
+## Preparatory Cycle - Second Year
+
+### Semester 1
+
+*   **Analysis 3**
+    *   **Courses (French):**
+        *   [Course 1](https://drive.google.com/open?id=1VTDFmbaIt9Air9ZpxLNgZoJs696xNIVW&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=1VR6Lqvcqjwo182hgTzATrZX2UXEL1Sp4&usp=drive_copy)
+        *   [Course 3](https://drive.google.com/open?id=18RtAe1pj-fpOq8KDVFVgeflDPlPOjDaT&usp=drive_copy)
+        *   [Course 4](https://drive.google.com/open?id=1Apk9yFSdblaBgC-6hZJVTWLUkdPkW9q0&usp=drive_copy)
+        *   [Course 5](https://drive.google.com/open?id=1N98Nq8phQ-1GlGnUqjeOi8wYfDq4J083&usp=drive_copy)
+    *   **Resumes:**
+        *   [Resume 1](https://drive.google.com/open?id=1Xq1brWQdHaEUQvk2CjhG85u9e-2aFanB&usp=drive_copy)
+        *   [Resume 2](https://drive.google.com/open?id=1IKriQwUHEQFWdB9Lzj7Q_6Xfy3-k5oMk&usp=drive_copy)
+        *   [Resume 3](https://drive.google.com/open?id=1mgBSSTmEICarSi8xDEpsjUC6SmJhme0I&usp=drive_copy)
+        *   [Resume 4](https://drive.google.com/open?id=1DFZys7vxMmtV37u8vwyu4ea5Atdg9ctF&usp=drive_copy)
+    *   **Exams & Interrogations:**
+        *   [Exam/Interro 1](https://drive.google.com/open?id=1y8sbpCmDJgeNiSxqvKPNMPH0RNs9QS-u&usp=drive_copy)
+        *   [Exam/Interro 2](https://drive.google.com/open?id=13T0R37wm-t2ecHLsLv8L917lii98uw2I&usp=drive_copy)
+        *   [Exam/Interro 3](https://drive.google.com/open?id=1g4DjRqfujtlbOUVXX8c3VJAkMS1QsdEa&usp=drive_copy)
+        *   [Exam/Interro 4](https://drive.google.com/open?id=1PPl3L4ei5uPmAMa8FjUDP1UJATLnHv_f&usp=drive_copy)
+        *   [Exam/Interro 5](https://drive.google.com/open?id=1UmsJnems9dxvtY0UpN9RY0-LKoDFegHE&usp=drive_copy)
+        *   [Exam/Interro 6](https://drive.google.com/open?id=1asNpPxLfh555p4p-e751rPzJWM8DCJCk&usp=drive_copy)
+        *   [Exam/Interro 7](https://drive.google.com/open?id=1-Od3fQVXRZsg7fD5u7kRzDKOLDkTQRtB&usp=drive_copy)
+        *   [Exam/Interro 8](https://drive.google.com/open?id=1Y_8iNLO1Qe12LaiF5p2TWJOSi9pQPIl5&usp=drive_copy)
+    *   **ENSTP Exams:**
+        *   [Exam 1](https://drive.google.com/open?id=1obVYlhzgQ7WnhkXlQ-mC2RdVnsU9tO3m&usp=drive_copy)
+        *   [Exam 2](https://drive.google.com/open?id=1oxajJ6Axosco9OQZf4GYIM5xJLj3P3yg&usp=drive_copy)
+        *   [Exam 3](https://drive.google.com/open?id=1KmjC0wmJRjWUsxD-b0fJcxXS8tESGbVn&usp=drive_copy)
+        *   [Exam 4](https://drive.google.com/open?id=1thiVZuSJiIGJaejdKR5cpZGHINY4C2cV&usp=drive_copy)
+        *   [Exam 5](https://drive.google.com/open?id=1sHxjhpCv2yCxkhvbAE04E7ejRLVSAJF6&usp=drive_copy)
+        *   [Exam 6](https://drive.google.com/open?id=1C7gSohPapLOOn6oyKb9cVn5gGgvNe-Af&usp=drive_copy)
+    *   **ENSTP TD:**
+        *   [TD 1](https://drive.google.com/open?id=1BIuyoDlQzx71WnVvY5sfum_ppIf3JaqW&usp=drive_copy)
+        *   [TD 2](https://drive.google.com/open?id=15BjPt3_ZraNKCa3MHbq4aF4TUDLGbYMr&usp=drive_copy)
+        *   [TD 3](https://drive.google.com/open?id=1HcO1ombUT5cojUJnf9qCOoogDV5hVSCP&usp=drive_copy)
+        *   [TD 4](https://drive.google.com/open?id=1uQz7Yp_kqoGBAMm4KpcS4VfDSNWhyuTq&usp=drive_copy)
+        *   [TD 5](https://drive.google.com/open?id=1QEaf6zPhIdmRYYFCmOdsdhKbS6THRwZx&usp=drive_copy)
+        *   [TD 6](https://drive.google.com/open?id=1Hd6RJ7iwd8cyWhot4bWtMW8amPKv0nG_&usp=drive_copy)
+
+*   **English:**
+    *   [2CP Classroom Fork ENSTP](https://classroom.google.com/u/9/c/NTU1NDgzNzY2NDAx)
+
+*   **Physics 3**
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=16tPHgnNAwqEVHru4pr8xThvoSOjDl-0U&usp=drive_copy)
+        *   [Other Courses](https://drive.google.com/open?id=1_gpkkh-StVlQfFbcIECOJZbmmRQ-J8D_&usp=drive_copy)
+        *   [All Courses Mr. Berroudji](https://drive.google.com/open?id=1fQXpR-bjd2ejnSCwj7V9VH0vdokuz5J-&usp=drive_copy)
+    *   **Resume:** [Resume](https://drive.google.com/open?id=1DeTog5eQjOaKP9QmPaNlK0JJ1mJm5BgQ&usp=drive_copy)
+    *   **DM Mr. Berroudji:** [DM](https://drive.google.com/open?id=1HGPrhiirnT-kH1hwYAlEfvEvZEI_ZyE7&usp=drive_copy)
+    *   **DS Mr. Berroudji:** [DS](https://drive.google.com/open?id=1eDBGZiYVXPuIvHVPwiwdl9DUhmnglwqy&usp=drive_copy)
+    *   **Exam Mr. Berroudji:** [Exam](https://drive.google.com/open?id=1g7DdDmdLewlZQkH3gVW3_WW0dMjIKppU&usp=drive_copy)
+    *   **TD Mr. Berroudji:**
+        *   [TD 1](https://drive.google.com/open?id=1XvXrDarSTXPL5tQhin-iyOJ7V0BhetNy&usp=drive_copy)
+        *   [TD 2](https://drive.google.com/open?id=1w2FXeKKzjoNTTw1Hbv9zobfazMJR3rRV&usp=drive_copy)
+        *   [TD 3](https://drive.google.com/open?id=1KY5yacEAPF9VMzcOz-O90OXrt_3J1BRa&usp=drive_copy)
+        *   [TD 4](https://drive.google.com/open?id=1ZC0LPo_0o2O3peq-Ip-c74K8deUv4suY&usp=drive_copy)
+
+*   **Chemistry 3**
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=1kKJhrDMN65UV7Y8MACvQrqy02_FuBYmi&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=106Ed9Dgy3CLh1IkaliLebhVSiwZbVicu&usp=drive_copy)
+        *   [Course 3](https://drive.google.com/open?id=1oAM077ElfvN3fVX1mLGGFK92y11ZKFxT&usp=drive_copy)
+        *   [Course 4](https://drive.google.com/open?id=1RqeBcfyvjYgoNF9sV1SFOlM0kDhYIMLn&usp=drive_copy)
+        *   [Course 5](https://drive.google.com/open?id=1L5MLypMOsf9RJbHUcnFPpVxlNbaanVo0&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1hJ0DU0zYlTUoi49rKpkt2WLdo8fwptHm&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1A-d1tzQnDToXWmi1l-pr49DgafwLTBSG&usp=drive_copy)
+
+*   **ANANUM 1**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1qb9MQqTLgqKDSoWwMPBzP3EddnmYy5E-&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1OWN4JH3G2qsdairfrK-a4_SBAnqJkyXC&usp=drive_copy)
+    *   **TD Mr. Hammadi:** [TD](https://drive.google.com/open?id=1AjlrkSrg5l_ksmXSA1uMjimLGZaUAjbu&usp=drive_copy)
+
+*   **Electricity 1**
+    *   **TD:** [TD](https://drive.google.com/open?id=1J0PXbDJPUQnbP5c57W_QVuaNPhTasGKe&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1hI8-QyNla3-BeZbTQZ37mYBqhYTgmHlH&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=19KscZFyujU6B-oMamn0toVTvPEQ6yBS1&usp=drive_copy)
+
+*   **Informatics 3**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1P5cUlD_qaJvhVcMX5XPCIRgcMenuv401&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1S58vxhwH6uNCrWf4LJjd8K0pJ2PIqP4T&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1Dj08cYdJQpo41HBlhi4BBYGs5U1TT6k9&usp=drive_copy)
+
+*   **MDF (Mechanics of Fluids)**
+    *   **Courses Mr. Berroudji:** [Courses](https://drive.google.com/open?id=101nmjOOG8x9jbIQUujIekWGyQ6C3-MYa&usp=drive_copy)
+    *   **DS Mr. Berroudji:** [DS](https://drive.google.com/open?id=1yNcgcli9YC5OnjzmcDSptycWnLNnEgMn&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1Qz-S-Qu83ESpZNjdsuS4iD4bKlxGQ8l9&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1vt-OpT5Z7lvoQaybA2J69q68hN-qesxH&usp=drive_copy)
+
+*   **Rational Mechanics**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1o31PIjvaPzeJ9RPqA0kYfZjiG89Z0uAt&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1BM6gl1nVZ4XucgVT8OY2JTnvLsIFnua3&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1SP_PKqiM5KIGIrNSsWWVu_nRnaSgwIay&usp=drive_copy)
+
+*   **Engineering:**
+    *   [Classroom Link](https://classroom.google.com/u/9/c/NzE5ODI3NzI4OTI4)
+
+### Semester 2
+
+*   **Analysis 4**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1FkLk_h1OMrbSMbf5buIrCH7j4Ifcggef&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1dHVTEueSPDYHY8ExOwpJrY4q0Y7MfGFG&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1g36075hCYANxvdsod-K4O-zB7pbmsSr6&usp=drive_copy)
+
+*   **ANANUM 2**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1HMAEx5mqQyAHP0G6hGH0vaMxnTs3t6_A&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1xTDmTtOvZrP6gCnMQ8zIzEPf_-esI3sb&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1p8u6mcy278AkcyFVD3nTnjLh7IvwT24L&usp=drive_copy)
+
+*   **Physics 4**
+    *   **Courses Mr. Berroudji:** [Courses](https://drive.google.com/open?id=1w4GcuybMbP9kR4MLBaMawr8tlZw4mm2i&usp=drive_copy)
+    *   **DS Mr. Berroudji:** [DS](https://drive.google.com/open?id=1WV5cZiFSRgS5Un8lqLgLN9dygahMM90v&usp=drive_copy)
+    *   **Exams Mr. Berroudji:** [Exams](https://drive.google.com/open?id=1VsbWBJ3OEXEUwbgTgHVBjhR6tx4xGNwF&usp=drive_copy)
+    *   **TD Mr. Berroudji:** [TD](https://drive.google.com/open?id=1s3A70nHjEulqApAXge3jDO5-4focxxCl&usp=drive_copy)
+
+*   **Chemistry 4**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1UilMG_f0E_9SFrb-WGD8BMTp78TIlbGX&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1yZz7sOC7NMZElJ47b2usrSZ0yC-ULB-3&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1EHqm9eAyd4yXBbbtqgQdukN-CKJJqI1u&usp=drive_copy)
+
+*   **Informatics 4**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1oc-FDLmRY-Lvq1FQLTp4T5-3mhVaIbTH&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1veu_MLKI5cT-4uXQszsEQKMwAzK_R4lR&usp=drive_copy)
+
+*   **Electronics**
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1lhxweJalP2PNcW4alRTd3WsiYjxIzG2K&usp=drive_copy)
+    *   **Resumes:** [Resumes](https://drive.google.com/open?id=1J67jdMvxzv_stKlkN03toxxACWDdmRtM&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1B2EPereIQvoOF4v1Pp0VcQrx9ct7SGPm&usp=drive_copy)
+
+*   **Resistance of Materials**
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=1DMz-ceaOB6fFEo7E05aFTDLUwLpJeeyh&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=1Fu_sNpn7XqBUUEs9nSDJeZJ5cuEG6P0d&usp=drive_copy)
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1GKnnFP37pQFqRdDh8Vwx7_WRR4_rdInF&usp=drive_copy)
+    *   **TDs:** [TDs](https://drive.google.com/open?id=18Y5Pu3w-J7ljF-V9hkKpD7z0_S1f_frM&usp=drive_copy)
+
+*   **Rational Mechanics 2**
+    *   **Book Kaddi:** [Book](https://drive.google.com/open?id=1sBwoJDR23jvoe33LEt-7cW1dIcYMQvFp&usp=drive_copy)
+    *   **TD & Solutions:** [TD & Solutions](https://drive.google.com/open?id=1hW7Oo0Fvizp4rRluOWtR-9WPuzyi9m_k&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1xE1lMMt8raXd5uZKiO1c6oieaOC_RSBP&usp=drive_copy)
+    *   **Interrogations & Exams:** [Interrogations & Exams](https://drive.google.com/open?id=1ekDJuWyHCj7lFaYP8hueQOYwME3M4av_&usp=drive_copy)
+
+*   **Engineering 2:**
+    *   [Link 1](https://t.me/enstp2cp/1986)
+    *   [Link 2](https://t.me/enstp2cp/1983)
+    *   [Link 3](https://t.me/enstp2cp/1915)
+
+*   **Technical Drawing 2:**
+    *   [Great Resume](https://t.me/enstp2cp/1927)
+
+### Second Year - DIB (Basic Infrastructures)
+
+*   **Base Aérienne & Travaux Maritimes:**
+    *   [Link 1](https://drive.google.com/open?id=1hHnlLoEWaUZxzzFLHmZQmVOTU9PybQzo&usp=drive_copy)
+    *   [Link 2](https://drive.google.com/open?id=1Ml04JUgHCd5bb0aysfA_mThgP3jYd_RP&usp=drive_copy)
+    *   **Exams S3 & S4:**
+        *   [Exam 1](https://drive.google.com/open?id=17pOY8Oa8y6yyI3uVg3iyfoLPbmafMr53&usp=drive_copy)
+        *   [Exam 2](https://drive.google.com/open?id=1wiVcEadbbeVBEh-_dCS9Tv-DnlqFTaI4&usp=drive_copy)
+        *   [Exam 3](https://drive.google.com/open?id=1nInMLS4og5J961D1U4qPK5gp1neBUmhR&usp=drive_copy)
+        *   [Exam 4](https://drive.google.com/open?id=1b2N3a_mTuZvPRYRTpeDrs2KJnTkAhPVv&usp=drive_copy)
+        *   [Exam 5](https://drive.google.com/open?id=1xiisLswbnq5PUjB3s9YMCst1yb-dkAMU&usp=drive_copy)
+        *   [Exam 6](https://drive.google.com/open?id=1B4Y5FzeUVSRuZDlsxpcLLHU-882B62lK&usp=drive_copy)
+        *   [Exam 7](https://drive.google.com/open?id=1p_fFvCFDLbPGo-9e60AcGXVt8_1elGt_&usp=drive_copy)
+    *   **Exams & Exercises:**
+        *   [Exam/Exercise 1](https://drive.google.com/open?id=12IZWCQKyb-aUYE4LS0T97XVnzyaP7ZCc&usp=drive_copy)
+        *   [Exam/Exercise 2](https://drive.google.com/open?id=12mRXiBbAbur25VoO-Yuyn3EYZFxetRYy&usp=drive_copy)
+    *   **Base Aérienne with Corrected Exam:** [Link](https://drive.google.com/open?id=120ljM206ER_mp0ZeY2i10Q1l5AMuNKBA&usp=drive_copy)
+    *   **LE+DEFERLEMENT:** [Link](https://drive.google.com/open?id=1FLQaGhf82-o8gQvFPJ74MqdNsy8GPAY3&usp=drive_copy)
+
+*   **ROUTE**
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=1oDLjIt8xeC6MrAJ65ZPlZE7ZOpcOiDwH&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=1pdH74Y7zzg9icOwoToywBRmy6eAVwMOf&usp=drive_copy)
+        *   [Course 3](https://drive.google.com/open?id=1Z5-0sgyP9Zgw0sGAPoYsYkEKLmIGGNKd&usp=drive_copy)
+        *   [Course 4](https://drive.google.com/open?id=1n6JGrZT1MEZ-o-oa5rYzOOPiKGFkde-Y&usp=drive_copy)
+    *   **Exercise:** [Exercise](https://drive.google.com/open?id=18pswxCbAjwQJhKZCxGX8Xxj6bYCpH784&usp=drive_copy)
+    *   **Final Exams:** [Final Exams](https://drive.google.com/open?id=1IveidQx8F8nvBDeUMEJDvnYZIWZjIZOw&usp=drive_copy)
+
+*   **VF1**
+    *   **Final Exams:** [Final Exams](https://drive.google.com/open?id=14T6Cbza5TWx9ZxWAwvdbM9mT9bcbZ7vL&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1DMjt2UThzp8rkm_kZFSqLcFKTxthAwDq&usp=drive_copy)
+    *   **Resume:** [Resume](https://drive.google.com/open?id=1Q043AlHeQeB8bA94vbh3L38gvv52Qs4r&usp=drive_copy)
+    *   **Note Cours Voie ferrée:** [Note](https://drive.google.com/open?id=1ftwfk6tHAT4C2xEgMte_iZeBn8OH9IAl&usp=drive_copy)
+    *   **Géométrie de la voie:** [Géométrie](https://drive.google.com/open?id=1RmTKU8fteDv9fanXVLYM3G0-L5eU_7w6&usp=drive_copy)
+
+*   **VF2**
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=1jzLJKDdpll7aVFHZWe_k_sVZDGfjSTDM&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=1mnXnzts0Z9_JL-cWiQpKLEHOzmTHvzFW&usp=drive_copy)
+
+*   **Pont Métalique S2**
+    *   **Exams:** [Exams](https://drive.google.com/open?id=1OWean7owOksNcxmKnchhr_nmkY53xqQm&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=11ojA7Gn6BUdW-VJgDjjyOA9aFDLpOq_x&usp=drive_copy)
+
+*   **MEF**
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1cCZdUE94oumfZyL5_vSsNnFD5cYVfN-k&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1NkUS1HSmAtJK-qBoEy8COMZZUwoDZk6o&usp=drive_copy)
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=12b_UfHzrbHlaP6vrsfBQBWlpmcVpg5oE&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=12cnUjFbColbMnznj2F7hpHIUbHTTSlAC&usp=drive_copy)
+        *   [Course 3](https://drive.google.com/open?id=12ljqBYdzC7FDNZCT47UwflMh1u2_2lJF&usp=drive_copy)
+
+*   **MDS**
+    *   **TD:** [TD](https://drive.google.com/open?id=1IK3Zx_TZZT4INk3fuTU0n8mG2NlQ7vj6&usp=drive_copy)
+    *   **Resume:** [Resume](https://drive.google.com/open?id=1WU3QDySrW-YImlHQxwuy8N4gRPZnCLMv&usp=drive_copy)
+
+*   **MDST**
+    *   **TD & Corrections:**
+        *   [TD/Corr 1](https://drive.google.com/open?id=1c6VM949H6belaF-95fRpwTAwfjfPAOzE&usp=drive_copy)
+        *   [TD/Corr 2](https://drive.google.com/open?id=1Y0OFjuIBTwkAnkO9wB-aBZSPffMvwe_B&usp=drive_copy)
+        *   [TD/Corr 3](https://drive.google.com/open?id=1gFJ4UAkzI3_UAk3ZP1CzfV5iv262EDsd&usp=drive_copy)
+        *   [TD/Corr 4](https://drive.google.com/open?id=1FmuCcr5F7rabu53WudTjem_nY3jm5e9g&usp=drive_copy)
+        *   [TD/Corr 5](https://drive.google.com/open?id=1lJOgYpOANZTubFIeuSvAaz_FubIKZyMT&usp=drive_copy)
+        *   [TD/Corr 6](https://drive.google.com/open?id=1AG1zUQoTvXGjYwMK8siZx4F3dW0liRLQ&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=11sBhUo-4xx8XVRBHPtp092JvhxxbYwF1&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=12XxWcPi4CTrcC5NLZ-6-6S1OYGbGPvCu&usp=drive_copy)
+
+*   **GTR**
+    *   **Ultimate Pack 1:** [Pack](https://drive.google.com/open?id=1OTHBJGlHN_5xK9UDjfDiDPZ9M4GLc5_c&usp=drive_copy)
+    *   **Courses:**
+        *   [Course 1](https://drive.google.com/open?id=12KYi7q7VETEQZz9JApwuEN8nP0b2coid&usp=drive_copy)
+        *   [Course 2](https://drive.google.com/open?id=12qbfpM4tuxTGttB39lVU8TzdbDzVk9O-&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1GNwHauIT7JGwWJ6fD4lRqzSTv-nkpHEy&usp=drive_copy)
+
+*   **DDST**
+    *   **Ultimate Pack:** [Pack](https://drive.google.com/open?id=1Xd4bEP-r0ha0G3G-nt-sOVMBsY4-SCmX&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1em7Hc-t6ZfPjh2QwQc4Ua0ca0yZ-5ccX&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1IkfilExXcbBB75mGFjUd9AFEUSOYeECM&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=1TZjl5ApfALwq05UHscc9nuSW7Us7ZXQR&usp=drive_copy)
+
+*   **Charpent Métalique**
+    *   **Ultimate Pack:** [Pack](https://drive.google.com/open?id=1mUe_2OUB_kyguxTfuSqVqOhWWPBj38MM&usp=drive_copy)
+
+*   **Beton Armée**
+    *   **Ultimate Pack:** [Pack](https://drive.google.com/open?id=1jc0uXe6VgnfV7bM4_CmWTBFP2J8iQEu_&usp=drive_copy)
+    *   **Courses:** [Courses](https://drive.google.com/open?id=11uyqmm3xJr6yEa5CjfphdTSjnfwKw3J1&usp=drive_copy)
+    *   **Exam:** [Exam](https://drive.google.com/open?id=1QbfzyBESv-TX9Vz6XtdRgBkKz7y8V3lj&usp=drive_copy)
+
+*   **Assinisment**
+    *   **Ultimate Pack:** [Pack](https://drive.google.com/open?id=1H0YjmSEqecZVVM2mqp785wnpfPpfww55&usp=drive_copy)
+    *   **Files 2024:** [Files](https://drive.google.com/open?id=1CgdYs_qRZvxlo6sOg0ZKTHI-hSNE4NZ5&usp=drive_copy)
+    *   **TD:** [TD](https://drive.google.com/open?id=1-D_8m-DsMSLvLNwnGWjryPn9wkk_FJ9F&usp=drive_copy)
+    *   **Exam & Interro 2023 & 2024:** [Exam/Interro](https://drive.google.com/open?id=1TxoZ9_tfF1g9PR_207bRQZO78lDPb9iQ&usp=drive_copy)
+
+### Second Year - DMS (Materials and Structures)
+
+*   **Semester 1**
+    *   **Topology:** [Course](https://drive.google.com/open?id=1NyWU7wuH3pB8fZzSXJYDk9F5CSN1hEbs&usp=drive_copy)
+    *   **RDM:** [Courses by Chapter](https://drive.google.com/open?id=145j_195_NqVx30wqPW6DAXV8qlVz05Dm&usp=drive_copy)
+    *   **PGC:** [Courses by Chapter](https://drive.google.com/open?id=1JADFBLnBLFJloTowsBFeDj99LMFq7DTe&usp=drive_copy)
+    *   **MMC:** [Course](https://drive.google.com/open?id=1vdYVvZNBxsl8YyfH_0N8wR-Mk3H8qnTp&usp=drive_copy)
+    *   **MDS:** [TD](https://drive.google.com/open?id=1O8JmhXn_fhFgo5w3yEqAk_v7Z746nI1t&usp=drive_copy)
+    *   **MDF:** [TD](https://drive.google.com/open?id=1ZMtdLm-WroDg0gv7Ihq4fXwyF8t811ox&usp=drive_copy)
+    *   **MDC:** [Course](https://drive.google.com/open?id=1s3mRg0nDYaG_xR4mxoTV2Q-Io-QCzZJ2&usp=drive_copy)
+    *   **Geology:** [Course](https://drive.google.com/open?id=1tJhNeQeYc4ODLcyLAjkxQnHlAyNTBj8x&usp=drive_copy)
+    *   **ANANUM:** [Ultimate Pack](https://drive.google.com/open?id=1gwVUC5ixS7CM7du3tyUm7wLwhNH0CN6M&usp=drive_copy)
+
+*   **Semester 2**
+    *   **Structure:** [Course](https://drive.google.com/open?id=1q7EGYCokJ7bRRFx1NZsDCl_pxqrKLu_A&usp=drive_copy)
+    *   **Route:** [Course](https://drive.google.com/open?id=1jPFW36G4QbXQzankoXhuAwnsGWQ3KHdy&usp=drive_copy)
+    *   **RDM:** [Course](https://drive.google.com/open?id=1wBiPykuAlUSp9j90oR9Vi4py3LhLjGiM&usp=drive_copy)
+    *   **MMC:** [Course](https://drive.google.com/open?id=1uJ9tX_1V8dDgur_mOJNv78dCNocRqb1B&usp=drive_copy)
+    *   **MDS3:** [Course](https://drive.google.com/open?id=1Edlq-Sa-JmcsSB_b-eqGPtiaIuXY5kg2&usp=drive_copy)
+    *   **MDS:** [Course](https://drive.google.com/open?id=1NyGiiMptpksgFrzyqtR-gUFdPtvezC3p&usp=drive_copy)
+    *   **MDC2:** [Ultimate Pack](https://drive.google.com/open?id=10mdXwENDNgShXYRWoyrnzYp9JttIqDr4&usp=drive_copy)
+    *   **Applied Hydraulics:** [Ultimate Pack](https://drive.google.com/drive/folders/1RbRRCxiUc8EfLz9YEYtfrcSvgJ36xaWA?usp=drive_link)
+    *   **Reinforced Concrete:** [Ultimate Pack](https://drive.google.com/drive/folders/1XoB78Y_uIE-_qLiNRSQZLa5_p_onIiL_?usp=drive_link)
+    *   **English:** [Resources](https://drive.google.com/open?id=1KYPZpfPjsQrJbqz3aAdUKCw-iXSseJTL&usp=drive_copy)
+
+## Other Schools' Resources
+
+*   **ENPA 1:** [Link](https://drive.google.com/drive/folders/14xsLGlVdN7xZyqVN41V0PloIlF_36FAG)
+*   **ENPA 2:** [Link](https://drive.google.com/drive/folders/12Q1ImCpjEfZdG9MsKZ3MLLsuLidduuYy)
+*   **ENPC:** [Link](https://drive.google.com/drive/folders/16Oqd04EmqpS_ivwEGDQAz-LFH7J16ViP)
+
+## Additional Resources
+
+*   **2nd Year Preparatory Cycle Concours:**
+    *   [Link 1](https://drive.google.com/open?id=14jplCiz04HIE7HS72_0BocEHcpexnq5H&usp=drive_copy)
+    *   [Link 2](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+    *   [Link 3](https://drive.google.com/open?id=1vJbWfM40_IHpkSvRZ1p7J2yP59mtO14n&usp=drive_copy)
+    *   [Link 4](https://drive.google.com/open?id=1_cBNNrv8VWn9vUtVV4I691es_xxeIdM-&usp=drive_copy)
+    *   [Link 5](https://drive.google.com/open?id=1QlNF9HlVIfyPmtMgxrbWiMPHwao5Vz08&usp=drive_copy)
+    *   [Link 6](https://drive.google.com/open?id=1pVvExKfn9dxspLTSIvVV1rKJciD0Chdv&usp=drive_copy)
+    *   [Link 7](https://drive.google.com/open?id=1xL8BcimnH3bRSqxHmwfpAfNMtLB4DpD5&usp=drive_copy)
+
+*   **Plus de Drive Link 1er Anne:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **Everything You Need:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **Info ENSTP Specialities:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **Info 2:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **Info About School:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **Current Website Look:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **DES FORMATIONS POR LES 3EME ANNEE DMS ET DIB:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **3EME ANNEE DIB COMING SOON:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **3EME ANNEE DMS COMING SOON:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **قانون الصفقات الجزائري:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+*   **مصطلحات الاشغال العمومية والبناء.pdf:** [Link](https://drive.google.com/open?id=1eMt9cVLBToXIwu1xuEa1iQzENt887KuC&usp=drive_copy)
+
+## Image Resources
+
+*   **Logo 2:** [logo2.png](/home/ubuntu/upload/logo2.png)
+*   **Logo:** [logo.png](/home/ubuntu/upload/logo.png)
+*   **App Logo:** [applogo.png](/home/ubuntu/upload/applogo.png)
+*   **Background:** [background.png](/home/ubuntu/upload/background.png)
+
+

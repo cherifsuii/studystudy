@@ -1,0 +1,52 @@
+## ENSTP Study Website: User Interface and User Experience (UI/UX) Design Prompt
+
+This prompt describes the desired visual appearance, interactive elements, and overall user experience for the ENSTP Study website. The focus is entirely on the user-facing aspects and how the website should feel to interact with, without mentioning any underlying technologies.
+
+### Overall Aesthetic and Feel
+
+The website should exude a clean, modern, and professional academic atmosphere. It should feel intuitive, organized, and visually appealing, encouraging prolonged engagement and easy access to information. The design should be minimalist yet engaging, with a strong emphasis on clarity and user-friendliness.
+
+### Color Palette and Typography
+
+The primary color scheme will be vibrant orange, pure white, and crisp black. The orange will serve as a dynamic accent, drawing attention to key interactive elements and branding. White will dominate as the background, providing a clean canvas for content, while black will be used for highly readable text. Subtle contrasts will be introduced with a light orange for hover effects and a dark gray for secondary elements, adding depth without clutter.
+
+Headings will utilize a bold, clean, and modern typeface, while body text will be highly readable and clear. A distinct, monospaced font will be reserved for any technical content, ensuring visual differentiation and precision.
+
+### Layout and Structure
+
+The layout will primarily feature a card-based design, where each section or content block is presented within distinct, softly rounded cards with subtle shadows. This approach enhances visual organization and makes content digestible. The overall structure will be functional yet visually appealing, with careful attention to spacing and visual hierarchy to guide the user's eye naturally through the content.
+
+#### Navigation
+
+A fixed navigation bar will be present at the top, featuring a distinct orange-colored "ENSTP Study" logo on the left. Menu items will be clearly visible in black text, with a smooth orange underline animation appearing on hover, providing clear visual feedback. This navigation will remain accessible as the user scrolls, ensuring consistent access to main sections: Accueil (Home), Préparatoire (Preparatory Cycle), and Ingénieur (Engineering Cycle).
+
+#### Hero Section
+
+The homepage will greet users with a prominent hero section featuring a large, inviting orange background. The main headline, "Votre Avenir Commence Ici" (Your Future Starts Here), will be bold and inspiring, complemented by a clear subtitle: "La plateforme étudiante créée pour les futurs ingénieurs de l'ENSTP. Tout ce dont vous avez besoin, organisé simplement." (The student platform created for future ENSTP engineers. Everything you need, simply organized.) Two clear and inviting call-to-action buttons, "Cycle Préparatoire" and "Cycle d'Ingénieur," will guide users to their respective academic paths.
+
+#### Search Functionality
+
+A powerful and highly visible search bar will be a central feature, especially on the homepage, where it will be prominently overlaid in the center of the hero section. This search bar will provide an intuitive way for users to find specific resources. When focused, it will emit a subtle orange glow, indicating readiness for input. Search results will be displayed clearly, showing the resource title and a breadcrumb trail indicating its location within the website's structure (e.g., Engineering / DMS / 1st Year / Semester 1 / RDM).
+
+#### Content Sections
+
+Content will be organized into logical sections, such as "Statistics," "Course Selection," "Features," and "Quick Access." Each section will be visually distinct, using appropriate headings and card layouts to present information clearly. For example, the "Statistics" section will highlight key metrics with large, easy-to-read numbers and concise descriptions. The "Course Selection" will present academic paths as clear, clickable cards.
+
+#### Interactive Elements and Responsiveness
+
+All interactive elements, such as buttons and links, will have clear visual states for hover and click, providing immediate feedback to the user. The website will be fully responsive, adapting seamlessly to various screen sizes, from large desktop monitors to mobile phones. This ensures a consistent and optimal viewing and interaction experience regardless of the device used.
+
+#### Animations and Transitions
+
+Subtle, smooth animations and transitions will be incorporated to enhance the user experience, making interactions feel fluid and modern. These will be used judiciously to guide attention and provide a polished feel, without being distracting.
+
+### User Experience (UX) Goals
+
+- **Effortless Navigation**: Users should easily find their desired academic resources with minimal clicks.
+- **Clarity and Readability**: Content should be presented in a clear, legible manner, reducing cognitive load.
+- **Engaging Interaction**: The website should feel pleasant and responsive to interact with.
+- **Expectation Management**: For content that is not yet available, clear "Coming Soon" indicators will be used to manage user expectations effectively.
+- **Comprehensive Resource Access**: Every single academic resource will be easily discoverable and accessible through a logical hierarchy and robust search functionality.
+
+This UI/UX prompt aims to create a website that is not only functional but also a joy for ENSTP students to use, making their academic journey smoother and more efficient.
+
